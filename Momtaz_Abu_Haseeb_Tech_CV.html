@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Momtaz Abu Haseeb — Software & Applied AI Engineer CV</title>
+  <style>
+    :root { --ink:#0f172a; --muted:#475569; --accent:#0369a1; --line:#cbd5e1; --bg:#f8fafc; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:"Segoe UI",system-ui,-apple-system,sans-serif; color:var(--ink); background:#e2e8f0; padding:24px 14px; line-height:1.45; font-size:13px; }
+    .toolbar { max-width:850px; margin:0 auto 14px; display:flex; justify-content:space-between; align-items:center; background:#0f172a; color:#fff; padding:10px 16px; border-radius:8px; }
+    .toolbar button { background:#38bdf8; color:#04111d; border:none; padding:7px 14px; border-radius:6px; font-weight:700; cursor:pointer; }
+    .page { max-width:850px; margin:0 auto; background:#fff; padding:34px 42px; border-radius:6px; box-shadow:0 8px 24px rgba(15,23,42,.08); }
+    header { border-bottom:2px solid var(--ink); padding-bottom:12px; margin-bottom:14px; }
+    h1 { font-size:24px; letter-spacing:-0.02em; color:var(--ink); }
+    .subtitle { font-size:14px; font-weight:700; color:var(--accent); margin:2px 0 8px; }
+    .meta { display:flex; flex-wrap:wrap; gap:6px 16px; color:var(--muted); font-size:12px; }
+    .meta a { color:var(--accent); text-decoration:none; }
+    section { margin-bottom:14px; }
+    h2 { font-size:13px; text-transform:uppercase; letter-spacing:0.06em; color:var(--accent); border-bottom:1px solid var(--line); padding-bottom:3px; margin-bottom:8px; }
+    p { margin-bottom:6px; }
+    .role { margin-bottom:10px; }
+    .role-head { display:flex; justify-content:space-between; align-items:baseline; gap:8px; }
+    .role-title { font-weight:700; font-size:13.5px; }
+    .role-date { font-size:12px; color:var(--muted); font-weight:600; white-space:nowrap; }
+    .role-org { font-size:12px; color:var(--muted); margin-bottom:4px; }
+    ul { padding-left:18px; }
+    li { margin-bottom:3px; }
+    .skills-table { display:grid; grid-template-columns:150px 1fr; gap:4px 10px; font-size:12.5px; }
+    .skills-label { font-weight:700; color:var(--ink); }
+    .proj { margin-bottom:7px; }
+    .proj strong { color:var(--ink); }
+    @media print {
+      body { background:#fff; padding:0; }
+      .toolbar { display:none; }
+      .page { box-shadow:none; padding:18px 24px; max-width:100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span>ATS-Ready Technical CV — OpenAI Foundation Fellowship</span>
+    <button onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <main class="page">
+    <header>
+      <h1>Momtaz Abu Haseeb</h1>
+      <div class="subtitle">Software &amp; Applied AI Engineer | EdTech Systems · Legacy Data Modernization · AI Governance</div>
+      <div class="meta">
+        <span>Assiut, Egypt (Full Egypt Work Authorization)</span>
+        <span>momtaza7med4@gmail.com</span>
+        <span>+20 10 1713 1442</span>
+        <a href="https://tparty335-coder.github.io/">tparty335-coder.github.io</a>
+        <a href="https://github.com/tparty335-coder">github.com/tparty335-coder</a>
+        <a href="https://linkedin.com/in/momtaz-ahmed-ba7235128">linkedin.com/in/momtaz-ahmed-ba7235128</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p>
+        Software and Applied AI Engineer with 3+ years of hands-on experience shipping production mobile, backend, and data-automation systems, paired with 22 years of domain leadership in Egypt's public primary education sector. Specialized in bilingual (Arabic/English) AI applications, legacy database modernization (12,760+ student records), privacy-first LLM data governance, and offline-resilient engineering for resource-constrained communities.
+      </p>
+    </section>
+
+    <section>
+      <h2>Core Technical Skills</h2>
+      <div class="skills-table">
+        <div class="skills-label">Applied AI &amp; LLMs</div>
+        <div>Hybrid RAG (BM25 + Dense Cosine), Structured JSON Outputs (Pydantic), Tool-Use Agent Loops, LLM Evaluation &amp; Red-Teaming, PII Redaction / Data Governance, Azure IPA Pronunciation Assessment, Google ML Kit</div>
+        <div class="skills-label">Languages &amp; Backend</div>
+        <div>Python (FastAPI, Pydantic, httpx, pytest, SQLite), Dart / Flutter, JavaScript / TypeScript, Google Apps Script, SQL</div>
+        <div class="skills-label">Data &amp; Infrastructure</div>
+        <div>SQLite / WASM (sql.js), MS Access Migration, Firebase (Firestore, Auth, Remote Config), Docker, Git, GitHub Actions CI, ruff</div>
+        <div class="skills-label">Languages (Spoken)</div>
+        <div>Arabic (Native), English (Professional Working Proficiency — Technical &amp; Pedagogical)</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected Software &amp; Applied AI Projects</h2>
+      <div class="proj">
+        <strong>EduBridge-AI — Bilingual Nonprofit RAG, PII Governance &amp; Evaluation Engine</strong> (Python, FastAPI, SQLite, pytest, CI)
+        <ul>
+          <li>Engineered a bilingual (Arabic/English) policy &amp; records assistant combining BM25 + dense vector retrieval, calibrated out-of-scope abstention, and read-only SQLite tool calling over synthetic school/NGO datasets.</li>
+          <li>Built a pre-LLM Data Governance Gate redacting Egyptian 14-digit national IDs, phone numbers, and emails, blocking prompt-injection attacks, and logging PII-free JSONL audit events.</li>
+          <li>Implemented a 35-case automated evaluation &amp; red-teaming suite achieving <strong>0.9467 Recall@3</strong>, <strong>0.92 MRR</strong>, <strong>0.96 Citation Accuracy</strong>, <strong>0.9714 Abstention Accuracy</strong>, and <strong>1.00 Safety/Schema Pass Rate</strong> with 23 passing pytest tests.</li>
+        </ul>
+      </div>
+      <div class="proj">
+        <strong>LingoBee (LingoBanana) — Published Bilingual AI EdTech App</strong> (Flutter, Firebase, Gemini, Azure Speech, Google Play)
+        <ul>
+          <li>Shipped to Google Play; integrated phoneme-level IPA pronunciation scoring via Azure Cognitive Services with a custom Arabic L1 interference mapper (<code>/p/</code>, <code>/v/</code>, <code>/θ/</code>, <code>/ð/</code>) and Gemini structured JSON question generation with offline fallback, rate limiting, and injection filters.</li>
+        </ul>
+      </div>
+      <div class="proj">
+        <strong>Jarvis AI Agent — Multi-Turn Tool-Use Agent with Defense-in-Depth</strong> (Python, Claude/Gemini APIs, SQLite, pytest)
+        <ul>
+          <li>Implemented a multi-turn tool-calling agent loop (32 tools) with persistent SQLite memory, AST-safe expression evaluation, workspace path sandboxing, and mandatory code-level confirmation gates for destructive actions.</li>
+        </ul>
+      </div>
+      <div class="proj">
+        <strong>SentiCore &amp; OmniLedger — Operational Backend &amp; Financial Anomaly Detection</strong> (FastAPI, SQLite WAL, Apps Script)
+        <ul>
+          <li>Architected a layered FastAPI operational platform featuring a 3-tier Data Governance Gate (<code>DataGovernanceError</code>) blocking client/government PII from leaving local infrastructure for Gemini API calls.</li>
+          <li>Built a 4,311-line multi-branch cloud accounting system in Google Apps Script with statistical Z-score outlier and duplicate-entry anomaly detection.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="role">
+        <div class="role-head">
+          <span class="role-title">Independent Software &amp; Applied AI Engineer (EdTech &amp; Automation)</span>
+          <span class="role-date">2023 – Present</span>
+        </div>
+        <div class="role-org">Self-Directed Product Engineering &amp; Consulting · Assiut, Egypt</div>
+        <ul>
+          <li>Designed, tested, and shipped Arabic-first mobile apps (<code>LingoBee</code> on Google Play, <code>Faseeh Kids</code> with 14 automated test suites and procedural Arabic phonics engine) and Python AI/backend systems.</li>
+          <li>Delivered cloud automation and financial/operational software (<code>OmniLedger</code>, <code>Qayd</code>, <code>SentiCore</code>) with strict data-privacy controls and automated reporting.</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <div class="role-head">
+          <span class="role-title">School Operations &amp; Digital Transformation Lead</span>
+          <span class="role-date">2016 – Present</span>
+        </div>
+        <div class="role-org">Ministry of Education — Ezbet Abdel-Samad Primary School · El-Badari, Assiut, Egypt</div>
+        <ul>
+          <li>Rescued and migrated a legacy 253-table / 515-query MS Access database covering <strong>12,760+ student records</strong> into an offline-first <strong>Vite + JavaScript + SQLite/WASM</strong> school ERP capable of running during full internet outages.</li>
+          <li>Automated ministry assessment calculations, A4 printable report cards, and academic promotion workflows; founded the <em>30-Day Academic Improvement Initiative</em> improving primary reading and math outcomes.</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <div class="role-head">
+          <span class="role-title">Arabic Language &amp; Primary Classroom Teacher</span>
+          <span class="role-date">2004 – 2016</span>
+        </div>
+        <div class="role-org">Ministry of Education · Assiut, Egypt</div>
+        <ul>
+          <li>12 years teaching foundational Arabic literacy, phonics, and continuous assessment to hundreds of primary students—providing direct pedagogical grounding for later AI/EdTech engineering.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education &amp; Verified Credentials</h2>
+      <ul>
+        <li><strong>B.Ed. in Education &amp; Arts (Arabic Language, Basic Education)</strong> — Assiut University, 2000</li>
+        <li><strong>Google Professional Certificates (Coursera):</strong> Foundations of Project Management (Apr 2021), Foundations: Data, Data, Everywhere (Jun 2021), Technical Support Fundamentals (Mar 2023), Bits &amp; Bytes of Computer Networking (Mar 2023)</li>
+        <li><strong>AI Essentials: Introduction to Artificial Intelligence</strong> (Udemy, Jan 2026) · <strong>ICDL Complete 7 Modules</strong> (2011)</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
